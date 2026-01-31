@@ -29,15 +29,6 @@ The following insights were derived from the final dataset:
 - Cuisine-wise average order value
 - High-value customer identification
 - Restaurant rating vs revenue analysis
-
----
-## 🧠 Key Insights
-
-- **Bangalore** generated the highest revenue from Gold members  
-- **Italian cuisine** has the highest average order value  
-- Restaurants with ratings **4.1 – 4.5** generated the highest total revenue  
-- A strong number of users spent more than ₹1000 in total  
-
 ---
 ## 🛠️ Tools & Technologies
 
